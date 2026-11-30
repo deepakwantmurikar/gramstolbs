@@ -4,6 +4,13 @@ Appended to automatically by the write-article pipeline after each scheduled
 run (3x/week). Newest entries at the top. This is what to check instead of
 reviewing every article — see `.claude/skills/write-article/SKILL.md`.
 
+## 2026-11-30
+- Skipped: backlog is still empty. `node tools/next-topic.js` returned `"topic": null, "remaining": 0`, same as the 2026-11-25 and 2026-11-27 runs — no new topics have been added to `content/topic-backlog.json` since then.
+- No article published, no files touched other than this digest entry, no draft written, nothing committed to `content/articles.json` or `content/topic-backlog.json`.
+- Housekeeping: found the local `main` branch ref was 2 commits behind the actual repo state (detached HEAD) at the start of this run — the 11-25 and 11-27 digest commits existed but local `main` hadn't been fast-forwarded. Confirmed those commits were already on `origin/main`, so no data was at risk; just re-pointed local `main` to match and re-verified the push. Not a pipeline issue, just stale local branch state in this container.
+- Per SOP (`.claude/skills/write-article/SKILL.md`, Step 0): an empty backlog is not a trigger to invent a new topic unattended. This is now three consecutive scheduled runs (3x/week) as a no-op. Deepak needs to add more vetted topics to `content/topic-backlog.json` (grams↔lbs scope, tier-1-country relevant, narrow `cautions` line for anything health/safety/finance-adjacent) — every run until then will be a no-op.
+- Still manual: Google Search Console submission is not applicable this run (nothing published).
+
 ## 2026-11-27
 - Skipped: backlog is still empty. `node tools/next-topic.js` returned `"topic": null, "remaining": 0`, same as the 2026-11-25 run — no new topics have been added to `content/topic-backlog.json` since then.
 - No article published, no files touched other than this digest entry, no draft written, nothing committed to `content/articles.json` or `content/topic-backlog.json`.
