@@ -4,6 +4,11 @@ Appended to automatically by the write-article pipeline after each scheduled
 run (3x/week). Newest entries at the top. This is what to check instead of
 reviewing every article — see `.claude/skills/write-article/SKILL.md`.
 
+## 2026-12-02
+- Skipped: backlog is empty. `node tools/next-topic.js` returned `{"topic":null,"remaining":0}`.
+- No article published this run. Per SOP, not inventing a new topic unattended — topic selection needs a human scope/YMYL pass.
+- Action needed: Deepak should add more vetted entries to `content/topic-backlog.json` before the next scheduled run.
+
 ## 2026-11-30
 - Skipped: backlog is still empty. `node tools/next-topic.js` returned `"topic": null, "remaining": 0`, same as the 2026-11-25 and 2026-11-27 runs — no new topics have been added to `content/topic-backlog.json` since then.
 - No article published, no files touched other than this digest entry, no draft written, nothing committed to `content/articles.json` or `content/topic-backlog.json`.
