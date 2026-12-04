@@ -112,7 +112,10 @@ const sm = fs.readFileSync('sitemap.xml', 'utf8');
 const locs = [...sm.matchAll(/<loc>(.*?)<\/loc>/g)].map((m) => m[1]);
 PAGES.forEach((p) => {
   const url = 'https://gramstolbs.com/' + (p === 'index.html' ? '' : norm(path.dirname(p)) + '/');
-  if (!locs.includes(url)) flag('page missing from sitemap: ' + url);
+  // Pages marked noindex are kept out of Google on purpose, so they must NOT be in the sitemap.
+  const noindex = /<meta name="robots"[^>]*noindex/.test(fs.readFileSync(p, 'utf8'));
+  if (noindex && locs.includes(url)) flag('noindex page is listed in sitemap: ' + url);
+  if (!noindex && !locs.includes(url)) flag('page missing from sitemap: ' + url);
 });
 if (locs.some((l) => /404|test\.html/.test(l))) flag('sitemap lists a page that should not be indexed');
 console.log('  ' + locs.length + ' URLs listed');
@@ -130,6 +133,7 @@ if (/Disallow:\s*\/\s*$/m.test(robots)) flag('robots.txt contains a blanket Disa
 const llms = fs.readFileSync('llms.txt', 'utf8');
 PAGES.forEach((p) => {
   const url = 'https://gramstolbs.com/' + (p === 'index.html' ? '' : norm(path.dirname(p)) + '/');
+  if (/<meta name="robots"[^>]*noindex/.test(fs.readFileSync(p, 'utf8'))) return; // hidden on purpose
   if (!llms.includes(url)) flag('llms.txt does not list ' + url);
 });
 console.log('  checked');

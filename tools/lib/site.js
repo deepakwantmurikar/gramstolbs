@@ -70,7 +70,7 @@ function head(p, page) {
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>${page.title}</title>
 <meta name="description" content="${page.desc}">
-
+${page.noindex ? '<meta name="robots" content="noindex, follow">\n' : ''}
 <!-- Google tag (gtag.js). Loaded async so it never blocks rendering.
      Disclosed in the privacy policy under Cookies and Analytics. -->
 <link rel="preconnect" href="https://www.googletagmanager.com">
@@ -511,7 +511,9 @@ function writeSitemap(root, corePages) {
   const today = new Date().toISOString().slice(0, 10);
 
   const blogEntries = [{ slug: 'blog', priority: '0.7', changefreq: 'weekly', lastmod: today }];
-  const articleEntries = articles.map((a) => ({
+  /* Articles marked "noindex": true in the registry stay live for visitors
+     but are kept out of Google, so they are left out of the sitemap too. */
+  const articleEntries = articles.filter((a) => !a.noindex).map((a) => ({
     slug: 'blog/' + a.slug,
     priority: '0.6',
     changefreq: 'monthly',
@@ -571,7 +573,7 @@ function llmsTemplate() {
 }
 
 function writeLlms(root) {
-  const articles = loadArticles();
+  const articles = loadArticles().filter((a) => !a.noindex);
   const blogSection = articles.length
     ? `\n## Blog\n${articles.map((a) => `- [${a.title}](${SITE}/blog/${a.slug}/): ${a.llmsDesc || a.excerpt}`).join('\n')}\n`
     : `\n## Blog\n- [Blog](${SITE}/blog/): New grams to lbs articles, published regularly.\n`;

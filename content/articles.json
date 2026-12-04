@@ -14,7 +14,8 @@
       "g to lb conversion table",
       "printable grams to pounds chart"
     ],
-    "llmsDesc": "A full reference table from 100 g to 10,000 g, in decimal pounds and in pounds and ounces, plus quick answers for the values people look up most."
+    "llmsDesc": "A full reference table from 100 g to 10,000 g, in decimal pounds and in pounds and ounces, plus quick answers for the values people look up most.",
+    "noindex": true
   },
   {
     "slug": "drone-weight-grams-to-pounds",
@@ -65,7 +66,8 @@
       "3d printer filament weight lbs",
       "filament net weight vs gross weight"
     ],
-    "llmsDesc": "A 1kg filament spool is 1,000 grams of printable material, or 2.2046 pounds net. The empty spool adds 150 to 260 grams on top, so a full spool weighed on a scale reads higher than the label."
+    "llmsDesc": "A 1kg filament spool is 1,000 grams of printable material, or 2.2046 pounds net. The empty spool adds 150 to 260 grams on top, so a full spool weighed on a scale reads higher than the label.",
+    "noindex": true
   },
   {
     "slug": "diamond-carats-grams-to-pounds",
@@ -82,7 +84,8 @@
       "diamond weight in pounds",
       "carat weight conversion chart"
     ],
-    "llmsDesc": "A carat is defined as exactly 0.2 grams, which makes it 0.0004 pounds. Here is the full carat-to-gram-to-pound chart, plus what a pound of diamonds would actually mean."
+    "llmsDesc": "A carat is defined as exactly 0.2 grams, which makes it 0.0004 pounds. Here is the full carat-to-gram-to-pound chart, plus what a pound of diamonds would actually mean.",
+    "noindex": true
   },
   {
     "slug": "deli-counter-grams-to-pounds",
@@ -133,7 +136,8 @@
       "usps weight bracket grams",
       "shipping weight brackets by country"
     ],
-    "llmsDesc": "USPS, Royal Mail, Canada Post and Australia Post postal weight brackets, converted to grams and pounds and lined up side by side for anyone shipping internationally."
+    "llmsDesc": "USPS, Royal Mail, Canada Post and Australia Post postal weight brackets, converted to grams and pounds and lined up side by side for anyone shipping internationally.",
+    "noindex": true
   },
   {
     "slug": "yarn-craft-grams-to-pounds",
@@ -151,7 +155,8 @@
       "how many skeins in a pound of yarn",
       "yarn weight conversion chart"
     ],
-    "llmsDesc": "Yarn and craft skein weights are printed in grams, but wholesale cones and bulk packs are usually priced by the pound. Here is the chart, the formula, and how many skeins actually make a pound."
+    "llmsDesc": "Yarn and craft skein weights are printed in grams, but wholesale cones and bulk packs are usually priced by the pound. Here is the chart, the formula, and how many skeins actually make a pound.",
+    "noindex": true
   },
   {
     "slug": "protein-powder-grams-to-pounds",
@@ -169,7 +174,8 @@
       "protein powder tub size chart",
       "how many pounds is a 1kg tub"
     ],
-    "llmsDesc": "US protein powder tubs are sized in pounds while most international tubs are labeled in grams or kilograms. Here is every common tub size converted both ways, plus how to compare price when sizes don’t match."
+    "llmsDesc": "US protein powder tubs are sized in pounds while most international tubs are labeled in grams or kilograms. Here is every common tub size converted both ways, plus how to compare price when sizes don’t match.",
+    "noindex": true
   },
   {
     "slug": "silver-platinum-grams-to-pounds",
@@ -187,7 +193,8 @@
       "troy ounce to pounds silver",
       "how many troy ounces in a pound"
     ],
-    "llmsDesc": "Silver and platinum are weighed in troy ounces, not the avoirdupois ounces and pounds used for everyday goods. Here is the gram and pound figure for common coin and bar sizes, plus the exact math behind the conversion."
+    "llmsDesc": "Silver and platinum are weighed in troy ounces, not the avoirdupois ounces and pounds used for everyday goods. Here is the gram and pound figure for common coin and bar sizes, plus the exact math behind the conversion.",
+    "noindex": true
   },
   {
     "slug": "baby-formula-portions-grams-to-pounds",
@@ -205,7 +212,8 @@
       "baby formula ounces to grams",
       "800g formula tin in pounds"
     ],
-    "llmsDesc": "Converting infant formula container sizes between grams, ounces and pounds to compare a US tub against an international tin — net container weight only, no feeding or scoop guidance."
+    "llmsDesc": "Converting infant formula container sizes between grams, ounces and pounds to compare a US tub against an international tin — net container weight only, no feeding or scoop guidance.",
+    "noindex": true
   },
   {
     "slug": "vintage-coin-grams-to-pounds",
@@ -223,6 +231,7 @@
       "how much does a gold sovereign weigh",
       "double eagle coin weight grams"
     ],
-    "llmsDesc": "The official minted weight of major bullion and vintage coins — American Eagle, Krugerrand, Sovereign, double eagle and more — converted from grams and troy ounces to pounds."
+    "llmsDesc": "The official minted weight of major bullion and vintage coins — American Eagle, Krugerrand, Sovereign, double eagle and more — converted from grams and troy ounces to pounds.",
+    "noindex": true
   }
 ]

@@ -83,8 +83,10 @@ function buildArticlePage(spec) {
 
   const tocHTML = spec.toc.map((t) => `          <li><a href="#${t.id}">${t.label}</a></li>`).join('\n');
 
+  const registered = lib.loadArticles().find((a) => a.slug === spec.slug);
   const page = {
     slug: 'blog/' + spec.slug,
+    noindex: !!(registered && registered.noindex),
     title: spec.metaTitle || (spec.title + ' | gramstolbs.com'),
     desc: spec.metaDesc,
     ogType: 'article',
@@ -212,6 +214,7 @@ function main() {
     articles.push(entry);
     console.log('Added to content/articles.json');
   } else {
+    if (articles[existingIdx].noindex) entry.noindex = true;
     articles[existingIdx] = entry;
     console.log('Updated existing entry in content/articles.json');
   }
